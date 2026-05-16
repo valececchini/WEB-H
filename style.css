@@ -26,7 +26,7 @@ body {
   padding: 0;
   margin: 0;
   line-height: 1.5;
-  overflow-x: auto;
+  overflow-x: hidden;
   overflow-y: auto;
 }
 
@@ -439,6 +439,45 @@ body {
     align-items: center;
   }
   
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .paginas {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .landing-page {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .info {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin-top: 15px;
+  }
+
+  .contacto {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .info-contacto {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .info img {
+    width: 100%;
+    padding: 15px;
+  }
+
   .barra-lateral,
   .contenido-principal {
     width: 100%;
@@ -446,7 +485,7 @@ body {
   }
   
   #form-container {
-    width: 100%;
+    width: 95%;
   }
 }
 
@@ -458,4 +497,10 @@ body {
   .barra-lateral{ 
     width: 300px;
   }
+}
+
+.landing-page,
+.contacto {
+  width: 95%;
+  max-width: 1000px;
 }
