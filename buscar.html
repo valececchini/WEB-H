@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nombre">Pokedex</div>
+        <ul class="paginas">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="buscar.html">Buscar</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <div id="form-container">
+        <section>
+            <h1>Pokédex Explorer</h1>
+            <div class="form-multiple">
+                <div class="form-group">
+                    <label class="label-encima">Pokémon (lowercase):</label>
+                    <input type="text" id="input-pokemon">
+                </div>
+            </div>               
+            <button id="boton-buscar-pokemon">Search Pokémon</button>           
+        </section>
+    </div>
+    <div class="pokedex">
+        <div class="barra-lateral">
+            <div class="tarjeta-pokemon">
+                <div class="foto-contenedor">
+                    <img src="fotos/Pikachu_SSBU.webp" alt="Foto de Pikachu" class="imagen-pokemon">
+                </div>
+                <h1 id="nombre-pokemon">Pikachu</h1>
+                <div class="fila-estadisticas">
+                    <div id="estadistica-habilidades">
+                        <p id="cantidad-habilidades">2</p>
+                        <p>Abilities</p>
+                    </div>
+                    <div id="estadistica-movimientos">
+                        <p id="cantidad-movimientos">4</p>
+                        <p>Moves</p>
+                    </div>
+                </div>
+                <p id="descripcion-pokemon">
+                    Pikachu is an Electric-type Pokémon, recognized for its yellow color, its cheeks that store electricity, and its lightning bolt-shaped tail. It is the main mascot of the Pokémon franchise and Ash’s companion in the anime. It can launch electric attacks such as “Thunder Shock” and usually represents energy, friendship, and bravery.
+                </p>
+            </div>
+            <div class="tarjeta-habilidades">
+                <h2 class="titulo-seccion">Abilities</h2>
+                <ul id="lista-habilidades">
+                    <li>Static</li>
+                    <li>Lightning Rod</li>
+                </ul>
+            </div>
+        </div>
+        <div class="contenido-principal">
+            <div class="seccion-movimientos">
+                <div class="contenedor-titulo">
+                    <img src="fotos/Poké_Ball_icon.svg.png" class="icono-titulo" alt="Posts"
+                        onerror="this.style.display='none'">
+                    <h2 class="titulo-seccion">Some moves</h2>
+                </div>
+                <div id="contenedor-movimientos">
+                    <p>Thunder Shock</p>
+                    <p>Electro Ball</p>
+                    <p>Iron Tail</p>
+                    <p>Quick Attack</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="main.js"></script>
+</html>
